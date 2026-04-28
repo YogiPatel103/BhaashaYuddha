@@ -12,7 +12,7 @@ const SKILL_TREE = [
   { id: 'numbers', title: 'Numbers', icon: '🔢', xpReward: 20, unlocked: true },
   { id: 'family', title: 'Family', icon: '👨‍👩‍👧', xpReward: 30, unlocked: false },
   { id: 'food', title: 'Food & Drink', icon: '🍛', xpReward: 30, unlocked: false },
-  { id: 'colors', title: 'Colours', icon: '🎨', xpReward: 25, unlocked: false },
+  { id: 'colors', title: 'Colors', icon: '🎨', xpReward: 25, unlocked: false },
   { id: 'travel', title: 'Travel', icon: '✈️', xpReward: 40, unlocked: false },
   { id: 'phrases', title: 'Phrases', icon: '💬', xpReward: 35, unlocked: false },
   { id: 'grammar', title: 'Grammar', icon: '📚', xpReward: 50, unlocked: false },

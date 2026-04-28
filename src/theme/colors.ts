@@ -52,8 +52,29 @@ export const NIGHT_SKY_THEME = {
   ...ACCENT_COLORS,
 };
 
-export type ThemeColors = typeof LIGHT_THEME;
 export type ThemeId = 'light' | 'dark' | 'nightSky';
+
+export interface ThemeColors {
+  id: ThemeId;
+  background: string;
+  card: string;
+  surface: string;
+  text: string;
+  textSecondary: string;
+  textMuted: string;
+  border: string;
+  tabBar: string;
+  tabBarBorder: string;
+  saffron: string;
+  teal: string;
+  ivory: string;
+  gold: string;
+  maroon: string;
+  primary: string;
+  success: string;
+  error: string;
+  warning: string;
+}
 
 export const THEMES: Record<ThemeId, ThemeColors> = {
   light: LIGHT_THEME,
