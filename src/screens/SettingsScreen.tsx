@@ -206,7 +206,7 @@ export function SettingsScreen({ onBack }: { onBack?: () => void }) {
           Version {APP_VERSION}
         </ThemedText>
         <View style={[styles.divider, { backgroundColor: theme.border, marginVertical: 12 }]} />
-        {['Privacy Policy', 'Terms of Service', 'Licences'].map((item) => (
+        {['Privacy Policy', 'Terms of Service', 'Licenses'].map((item) => (
           <TouchableOpacity key={item} style={styles.menuItem}>
             <ThemedText variant="body">{item}</ThemedText>
             <ThemedText variant="body" color={theme.textMuted}>
